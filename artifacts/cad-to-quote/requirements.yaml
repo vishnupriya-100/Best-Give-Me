@@ -1,0 +1,19 @@
+packages:
+  "react-router-dom": "Standard routing library for multi-page React applications"
+  "framer-motion": "Required for smooth page transitions, sidebar animations, and chat assistant toggle"
+  "recharts": "Used for the Cost Breakdown pie and bar charts"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/cad-to-quote/public/images/hero-bg.png"
+    description: "Abstract 3D CAD wireframe background with glowing blue and cyan nodes on a deep dark slate background, modern industrial aesthetic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/cad-to-quote/public/images/logo.png"
+    description: "Minimalist geometric AI manufacturing logo mark in cyan and deep blue on transparent background, sleek tech startup vibe"
+    aspect_ratio: "1:1"
+
+notes:
+  - Application uses React Router for routing instead of Wouter
+  - Frontend-only application using mock data for demonstration
+  - Dark mode is supported and can be toggled in the Settings page

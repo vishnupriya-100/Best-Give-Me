@@ -1,0 +1,356 @@
+You are an expert frontend engineer. Build a **production-quality multi-page frontend application** for a project called:
+
+CAD-to-Quote AI Agent
+
+This platform generates **instant manufacturing cost estimates from uploaded 3D CAD models**.
+
+The UI should look like a **modern AI SaaS dashboard used by engineers and startups**.
+
+---
+
+TECH STACK
+
+Use:
+
+React + Vite
+React Router (for multi-page routing)
+Tailwind CSS
+Framer Motion (for smooth animations)
+Lucide Icons
+Recharts (for cost visualization)
+
+Architecture must be **clean, modular, scalable, and production-ready**.
+
+---
+
+APPLICATION GOAL
+
+Users upload a CAD file and receive a **transparent manufacturing cost estimate** with:
+
+Material cost
+Machining cost
+Setup cost
+Overhead cost
+
+The UI should also display:
+
+Detected CAD features
+Manufacturing complexity
+Design for Manufacturability (DFM) suggestions
+What-if cost simulations
+
+---
+
+IMPORTANT
+
+This must be a **true multi-page application** using React Router.
+
+Each major function must have its **own page and route**.
+
+---
+
+PROJECT STRUCTURE
+
+/src
+/components
+Navbar.jsx
+Sidebar.jsx
+UploadCard.jsx
+ChatAssistant.jsx
+CostBreakdownChart.jsx
+FeatureCard.jsx
+DFMSuggestionCard.jsx
+WhatIfSimulator.jsx
+QuoteTable.jsx
+LoadingSkeleton.jsx
+/pages
+Home.jsx
+Dashboard.jsx
+Upload.jsx
+QuoteResults.jsx
+Insights.jsx
+History.jsx
+Settings.jsx
+/services
+api.js
+/data
+mockData.js
+/App.jsx
+/main.jsx
+
+---
+
+ROUTES
+
+/ → Home Page
+/dashboard → Main dashboard
+/upload → Upload CAD model
+/quote-results → Cost estimation results
+/insights → Design insights + DFM suggestions
+/history → Previous quotes
+/settings → User settings
+
+---
+
+PAGE 1 — HOME
+
+Hero section:
+
+Title:
+CAD-to-Quote AI Agent
+
+Subtitle:
+Instant Manufacturing Cost Estimation from CAD Models
+
+Buttons:
+Start New Quote
+View Demo
+
+Sections:
+
+How it Works
+Upload CAD → AI Feature Detection → Instant Quote
+
+Features:
+AI Feature Recognition
+Transparent Cost Breakdown
+Design Optimization Suggestions
+
+---
+
+PAGE 2 — DASHBOARD
+
+Professional dashboard layout:
+
+Left sidebar navigation
+Top navbar
+Main workspace
+
+Widgets:
+
+Recent Quotes
+Average Manufacturing Cost
+Most Common Materials
+Quick Start button
+
+---
+
+PAGE 3 — UPLOAD PAGE
+
+Main interface for uploading CAD files.
+
+Drag and drop upload card.
+
+Supported formats:
+
+.STEP
+.STL
+.IGES
+
+Form inputs:
+
+Material
+Aluminum
+Steel
+Titanium
+Plastic
+
+Quantity
+
+Tolerance Level
+Standard
+Tight
+Ultra Precision
+
+Surface Finish
+Rough
+Smooth
+Polished
+
+Button:
+Generate Quote
+
+Show loading animation while processing.
+
+---
+
+PAGE 4 — QUOTE RESULTS
+
+Display a **professional cost estimation dashboard**.
+
+Top card:
+
+Total Estimated Cost
+
+Below that show charts:
+
+Material Cost
+Machining Cost
+Setup Cost
+Overhead Cost
+
+Use Recharts bar or pie chart.
+
+Show feature detection results:
+
+Holes detected
+Pockets detected
+Surface finish complexity
+Geometry complexity score
+
+---
+
+PAGE 5 — DESIGN INSIGHTS
+
+Explain cost drivers and provide suggestions.
+
+Sections:
+
+Detected Manufacturing Features
+
+Complexity Indicators
+
+DFM Suggestions
+
+Example cards:
+
+“Reduce pocket depth to lower machining time.”
+
+“Using standard tolerance may reduce cost by 18%.”
+
+“Combining hole patterns could simplify drilling.”
+
+Each card shows potential cost savings.
+
+---
+
+PAGE 6 — WHAT-IF SIMULATION
+
+Interactive cost simulator.
+
+User can change:
+
+Material
+Tolerance
+Quantity
+
+Estimated cost should update dynamically using mock data.
+
+---
+
+PAGE 7 — QUOTE HISTORY
+
+Show previously generated quotes.
+
+Display table with:
+
+CAD File Name
+Material
+Quantity
+Estimated Cost
+Date
+
+Add:
+
+View Details button.
+
+---
+
+PAGE 8 — SETTINGS
+
+User preferences:
+
+Default material
+Default tolerance
+Currency format
+Dark mode toggle
+
+---
+
+GLOBAL AI CHAT ASSISTANT
+
+Create a floating chat assistant visible on all pages.
+
+Example interaction:
+
+User:
+Upload CAD model
+
+AI:
+Detected 4 holes and 2 pockets. Estimated machining complexity: Medium.
+
+User:
+How can I reduce cost?
+
+AI:
+Reducing pocket depth and switching to standard tolerance may reduce cost by 15%.
+
+---
+
+UI DESIGN
+
+Design style:
+
+Modern AI SaaS dashboard
+Industrial engineering aesthetic
+
+Colors:
+
+Slate gray
+Deep blue
+White backgrounds
+
+Use:
+
+Rounded cards
+Soft shadows
+Smooth transitions
+Framer Motion animations
+
+---
+
+MOCK DATA
+
+Simulate:
+
+CAD feature detection
+Cost calculation
+DFM suggestions
+
+Store mock data inside:
+
+/data/mockData.js
+
+---
+
+EXTRA FEATURES
+
+Add:
+
+Skeleton loaders
+Error states
+Responsive mobile layout
+Sidebar collapse animation
+Animated charts
+File upload progress indicator
+
+---
+
+EXPECTED OUTPUT
+
+Generate a **complete frontend project** with:
+
+Multi-page routing
+Professional dashboard UI
+Reusable components
+Mock AI responses
+Clean code structure
+
+The project must run with:
+
+npm install
+npm run dev
+
+---
+
+The UI should look like a **real startup product demo ready for hackathons or presentations**.
